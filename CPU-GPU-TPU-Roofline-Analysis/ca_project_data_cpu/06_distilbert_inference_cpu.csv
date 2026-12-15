@@ -1,0 +1,5 @@
+device,model,parameters,batch_size,mean_ms,median_ms,std_ms,p95_ms,p99_ms,throughput_samples_per_sec
+cpu,DistilBERT,66362880,1,43.0986,42.5658,1.3138,45.5903,46.2381,23.2
+cpu,DistilBERT,66362880,2,62.053,60.4385,4.5193,69.47,74.193,32.23
+cpu,DistilBERT,66362880,4,255.97,268.0244,140.5992,479.4131,480.4316,15.63
+cpu,DistilBERT,66362880,8,262.8479,234.9077,92.1377,402.0121,406.2928,30.44

@@ -1,0 +1,5 @@
+device,size_mb,operation,mean_ms,median_ms,std_ms,p95_ms,p99_ms,bandwidth_gbs,note
+cpu,64,cpu_memory_copy,35.5042,34.1387,2.6429,40.2636,42.1521,1.8,CPU has no host-to-device transfer; memory copy bandwidth reported
+cpu,256,cpu_memory_copy,137.9491,136.2132,4.2908,145.1998,149.228,1.86,CPU has no host-to-device transfer; memory copy bandwidth reported
+cpu,512,cpu_memory_copy,393.451,410.4121,43.4629,418.5729,418.8902,1.3,CPU has no host-to-device transfer; memory copy bandwidth reported
+cpu,1024,cpu_memory_copy,565.5445,559.7362,21.5418,603.2541,604.3551,1.81,CPU has no host-to-device transfer; memory copy bandwidth reported

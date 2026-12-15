@@ -1,0 +1,2 @@
+device,cpu_model,ram_total,pytorch_version
+cpu,Intel(R) Xeon(R) CPU @ 2.20GHz,13286932 kB,2.14.1+cpu

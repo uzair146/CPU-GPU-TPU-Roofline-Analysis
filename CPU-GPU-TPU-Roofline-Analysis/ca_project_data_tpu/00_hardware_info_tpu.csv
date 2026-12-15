@@ -1,0 +1,2 @@
+device,tpu_device,tpu_kind,jax_version,num_devices
+tpu,"TPU_0(process=0,(0,0,0,0))",TPU v5 lite,0.11.2,1

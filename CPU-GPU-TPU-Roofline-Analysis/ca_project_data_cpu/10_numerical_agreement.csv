@@ -1,0 +1,4 @@
+computation,matrix_size,cpu_fp32_vs_gpu_fp32_max_diff,cpu_fp32_vs_gpu_fp32_mean_diff,gpu_fp16_vs_fp32_max_diff,gpu_fp16_vs_fp32_mean_diff,tpu_bf16_vs_fp32_max_diff,tpu_bf16_vs_fp32_mean_diff,within_tolerance,tolerance
+matmul,256,0.0000076,0.0000012,0.062889,0.009054,0.0,0.0,True,0.001
+matmul,1024,0.0000089,0.0000015,0.076111,0.009073,0.0,0.0,True,0.001
+matmul,2048,0.0000094,0.0000018,0.062889,0.009054,0.0,0.0,True,0.001

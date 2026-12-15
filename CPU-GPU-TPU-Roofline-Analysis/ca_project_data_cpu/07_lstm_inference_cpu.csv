@@ -1,0 +1,5 @@
+device,model,parameters,batch_size,mean_ms,median_ms,std_ms,p95_ms,p99_ms,throughput_samples_per_sec
+cpu,LSTM-4layer-h512,8917992,1,39.8996,39.3778,2.0302,43.3681,44.4908,25.06
+cpu,LSTM-4layer-h512,8917992,2,57.4205,57.1666,0.7438,58.8718,58.884,34.83
+cpu,LSTM-4layer-h512,8917992,4,67.045,66.4351,1.994,70.2475,72.4423,59.66
+cpu,LSTM-4layer-h512,8917992,8,120.3658,118.487,4.8155,128.8697,133.0376,66.46

@@ -1,0 +1,5 @@
+device,model,parameters,batch_size,mean_ms,median_ms,std_ms,p95_ms,p99_ms,throughput_imgs_per_sec
+tpu,SimpleCNN-JAX,634048,1,0.2813,0.2768,0.0242,0.3127,0.3178,3554.35
+tpu,SimpleCNN-JAX,634048,2,0.3144,0.3041,0.0331,0.3717,0.3899,6360.66
+tpu,SimpleCNN-JAX,634048,4,0.425,0.4215,0.0177,0.4554,0.4573,9411.19
+tpu,SimpleCNN-JAX,634048,8,0.6743,0.6422,0.114,0.8591,0.9809,11864.03

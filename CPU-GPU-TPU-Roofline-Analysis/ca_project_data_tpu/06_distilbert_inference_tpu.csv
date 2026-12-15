@@ -1,0 +1,7 @@
+device,model,parameters,batch_size,mean_ms,median_ms,std_ms,p95_ms,p99_ms,throughput_samples_per_sec
+tpu,DistilBERT-proxy-JAX,27672576,1,0.3597,0.339,0.0335,0.4107,0.4161,2779.72
+tpu,DistilBERT-proxy-JAX,27672576,2,0.2225,0.2157,0.0266,0.2663,0.276,8987.83
+tpu,DistilBERT-proxy-JAX,27672576,4,0.293,0.2516,0.161,0.5735,0.7079,13650.66
+tpu,DistilBERT-proxy-JAX,27672576,8,0.235,0.2231,0.0247,0.2742,0.2768,34041.83
+tpu,DistilBERT-proxy-JAX,27672576,16,0.2584,0.2549,0.0254,0.2991,0.3049,61921.95
+tpu,DistilBERT-proxy-JAX,27672576,32,0.3366,0.3039,0.0545,0.4185,0.4313,95074.26

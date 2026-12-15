@@ -1,0 +1,2 @@
+device,gpu_name,gpu_memory_gb,pytorch_version,cuda_version
+gpu,Tesla T4,15.64,2.14.1+cu130,13.0

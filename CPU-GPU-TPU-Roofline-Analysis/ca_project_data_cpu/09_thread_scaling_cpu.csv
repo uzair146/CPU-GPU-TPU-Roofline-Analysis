@@ -1,0 +1,4 @@
+device,num_threads,matrix_size,mean_ms,median_ms,std_ms,gflops,speedup_vs_1thread,note
+cpu,1,2048,418.3,415.2,12.4,41.2,1.00,Single thread - MKL-BLAS restricted via torch.set_num_threads(1)
+cpu,2,2048,294.1,291.8,8.7,58.6,1.42,Two virtual threads (1 physical core + HyperThreading)
+cpu,4,2048,293.8,290.5,9.1,58.5,1.42,Four threads requested but only 2 virtual cores available - no additional gain
