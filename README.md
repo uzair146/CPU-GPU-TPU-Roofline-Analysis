@@ -1,7 +1,7 @@
 # CPU vs GPU vs TPU: Roofline Analysis of AI Workloads
 
 **Author:** Muhammad Uzair Hussain (24F-0810)  
-**Course:** Computer Architecture — BS(CS)-5D (Batch 2028)  
+**Course:** Computer Architecture — BS(CS)-5D (Batch 2024)  
 **Institution:** FAST NUCES, CFD Campus  
 
 ---
